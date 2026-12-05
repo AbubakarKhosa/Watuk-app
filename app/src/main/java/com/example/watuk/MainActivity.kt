@@ -239,7 +239,7 @@ fun WatukApp() {
                         )
                         SettingsRow(
                             "Lup per (maunds)" to lupPer.value,
-                            null to "",
+                            null,
                             onFirst = { lupPer.value = it },
                             onSecond = {}
                         )
